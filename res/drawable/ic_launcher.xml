@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Apple Squircle Soft Drop Border -->
+    <path
+        android:fillColor="#D8D8DE"
+        android:pathData="M27,9 L81,9 C90.9,9 99,17.1 99,27 L99,81 C99,90.9 90.9,99 81,99 L27,99 C17.1,99 9,90.9 9,81 L9,27 C9,17.1 17.1,9 27,9 Z" />
+
+    <!-- Crisp White Apple Notes Paper Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,10 L81,10 C90.4,10 98,17.6 98,27 L98,81 C98,90.4 90.4,98 81,98 L27,98 C17.6,98 10,90.4 10,81 L10,27 C10,17.6 17.6,10 27,10 Z" />
+
+    <!-- Classic iOS Notes Golden Header Band -->
+    <path
+        android:fillColor="#F7BA0B"
+        android:pathData="M27,10 L81,10 C90.4,10 98,17.6 98,27 L98,35 L10,35 L10,27 C10,17.6 17.6,10 27,10 Z" />
+
+    <!-- Liquid Glass Upper Specular Sheen on Gold Header -->
+    <path
+        android:fillColor="#FFD43B"
+        android:pathData="M27,10.5 L81,10.5 C89.2,10.5 96,16.2 97.4,23.5 L10.6,23.5 C12,16.2 18.8,10.5 27,10.5 Z" />
+
+    <!-- Subtle Perforated Paper Seam Line Below Header -->
+    <path
+        android:fillColor="#E2C36B"
+        android:pathData="M10,35 L98,35 L98,36.8 L10,36.8 Z" />
+
+    <!-- Three Authentic Ruled Hairlines Across Paper -->
+    <path
+        android:fillColor="#E5E5EA"
+        android:pathData="M10,53 L98,53 L98,54.6 L10,54.6 Z" />
+    <path
+        android:fillColor="#E5E5EA"
+        android:pathData="M10,70 L98,70 L98,71.6 L10,71.6 Z" />
+    <path
+        android:fillColor="#E5E5EA"
+        android:pathData="M10,87 L98,87 L98,88.6 L10,88.6 Z" />
+</vector>
