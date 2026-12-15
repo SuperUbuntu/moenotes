@@ -1,0 +1,27 @@
+# Build outputs & scratch directories
+build/
+build_apk_work/
+dist/
+*.o
+*.so
+*.dex
+*.ap_
+*.flat
+*.core
+core
+core.*
+
+# Signing keystores & APK signature metadata (never commit private keys)
+keystore/
+*.jks
+*.keystore
+*.p12
+*.idsig
+
+# IDE / OS / Gradle metadata
+.gradle/
+.idea/
+local.properties
+*.iml
+.DS_Store
+Thumbs.db
