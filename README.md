@@ -1,6 +1,6 @@
 # Apple Notes (iOS 26/27 1:1 还原版) — 纯 ARM64 汇编 Android 实现
 
-[English Documentation](README.en.md) · [底层架构白皮书](docs/ARCHITECTURE.md) · [预编译签名 APK (`release/`)](release/iOSNotes_PureASM_arm64.apk)
+[English Documentation](README.en.md) · [底层架构白皮书](docs/ARCHITECTURE.md) · [预编译签名 APK（base64 文本，`release/`）](release/iOSNotes_PureASM_arm64.apk.b64)
 
 ![Architecture](https://img.shields.io/badge/Arch-ARMv8--A%20AArch64-E09B00?style=flat-square)
 ![High-Level Code](https://img.shields.io/badge/Java%20%2F%20Kotlin%20%2F%20C%20%2F%20C%2B%2B-0%20Lines-success?style=flat-square)
@@ -46,9 +46,11 @@ flowchart TD
 
 ## 快速体验（直接安装预编译 APK）
 
-仓库 [`release/iOSNotes_PureASM_arm64.apk`](release/iOSNotes_PureASM_arm64.apk) 已附带 V2+V3 签名、16KB 页对齐的可安装 ARM64 APK（约 `133 KB`）：
+预编译的 V2+V3 签名、16KB 页对齐 ARM64 APK（约 `133 KB`）以 base64 文本存放在 [`release/iOSNotes_PureASM_arm64.apk.b64`](release/iOSNotes_PureASM_arm64.apk.b64)，一条命令还原并校验：
 
 ```bash
+base64 -d release/iOSNotes_PureASM_arm64.apk.b64 > release/iOSNotes_PureASM_arm64.apk
+echo "03ceaafdaadb6e9121d5e1d6e7eec7b08bcebe7f80f5a3ec86d345e4e1caee54  release/iOSNotes_PureASM_arm64.apk" | sha256sum -c -
 adb install -r release/iOSNotes_PureASM_arm64.apk
 ```
 

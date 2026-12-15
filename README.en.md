@@ -1,6 +1,6 @@
 # Apple Notes (iOS 26/27 1:1 Replica) — Pure ARM64 Assembly for Android
 
-[简体中文说明](README.md) · [Architecture Whitepaper](docs/ARCHITECTURE.md) · [Pre-built Signed APK (`release/`)](release/iOSNotes_PureASM_arm64.apk)
+[简体中文说明](README.md) · [Architecture Whitepaper](docs/ARCHITECTURE.md) · [Pre-built Signed APK (base64 text, `release/`)](release/iOSNotes_PureASM_arm64.apk.b64)
 
 ![Architecture](https://img.shields.io/badge/Arch-ARMv8--A%20AArch64-E09B00?style=flat-square)
 ![High-Level Code](https://img.shields.io/badge/Java%20%2F%20Kotlin%20%2F%20C%20%2F%20C%2B%2B-0%20Lines-success?style=flat-square)
@@ -31,7 +31,9 @@ An Android replica of **Apple iOS Notes** built entirely in **13,800+ lines of h
 ## Quick Install & Build
 
 ```bash
-# Install pre-built V2+V3 signed ARM64 APK (~133 KB)
+# Decode the pre-built V2+V3 signed ARM64 APK (~133 KB, stored as base64 text)
+base64 -d release/iOSNotes_PureASM_arm64.apk.b64 > release/iOSNotes_PureASM_arm64.apk
+echo "03ceaafdaadb6e9121d5e1d6e7eec7b08bcebe7f80f5a3ec86d345e4e1caee54  release/iOSNotes_PureASM_arm64.apk" | sha256sum -c -
 adb install -r release/iOSNotes_PureASM_arm64.apk
 
 # Run static AAPCS64 ABI audit + 10-suite QEMU-AArch64 CheckJNI runtime verification
